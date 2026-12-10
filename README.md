@@ -17,3 +17,11 @@ Run the MCP client:
 ```bash
 uv run client.py
 ```
+## Running the Project
+
+// Run the MCP server:
+
+```bash
+uv run server.py
+```
+//
